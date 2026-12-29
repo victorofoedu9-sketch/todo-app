@@ -1,0 +1,10 @@
+﻿{
+  "name": "Tarping — Chats with your people",
+  "short_name": "Tarping",
+  "description": "A cozy place to catch up with friends, share moments, and keep conversations going.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#100d0f",
+  "theme_color": "#171214",
+  "icons": [{ "src": "/tarping.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
